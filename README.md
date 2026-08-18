@@ -104,7 +104,7 @@ Contains product data, application logic, interactions, cart, wishlist, checkout
 
 🚀 How to Run Locally
 Clone the repository:
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/adkumar2651/TechWorld-Electronics-Gadgets/tree/main
 Open the project folder.
 Open index.html in a modern web browser.
 
