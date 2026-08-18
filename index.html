@@ -1,0 +1,2146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>TechWorld – Modern Electronics & Gadgets</title>
+  <meta name="description" content="Shop the latest smartphones, laptops, audio gear, smart wearables, and premium accessories at TechWorld with genuine warranty and express delivery.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans for ultra-clean tech typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons for crisp vector icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <aside class="announcement-bar" id="announcementBar">
+    <div class="container bar-content">
+      <div class="announcement-text">
+        <span class="badge-pulse"><i class="fa-solid fa-bolt"></i> MEGA TECH SALE</span>
+        <span>Get 10% OFF on all premium gadgets with code <strong class="coupon-tag" id="promoCopyTag" title="Click to copy">TECH10</strong> | Free Nationwide Express Shipping over ₹999</span>
+      </div>
+      <div class="announcement-right">
+        <a href="#track-order" class="top-link" id="topTrackLink"><i class="fa-solid fa-truck-fast"></i> Track Order</a>
+        <span class="divider">|</span>
+        <a href="#contact" class="top-link" id="topContactLink"><i class="fa-solid fa-headset"></i> 24/7 Support</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-main">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" id="brandLogoBtn" aria-label="TechWorld Home">
+        <div class="logo-icon-box">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">TECH<span class="text-accent">WORLD</span></span>
+          <span class="logo-tagline">Electronics & Gadgets</span>
+        </div>
+      </a>
+
+      <!-- Desktop Search Bar -->
+      <div class="header-search-container" id="headerSearchContainer">
+        <form class="search-form" id="searchForm" role="search">
+          <div class="search-input-wrapper">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="search" id="searchInput" class="search-input" placeholder="Search smartphones, laptops, audio, accessories..." autocomplete="off" aria-label="Search products">
+            <button type="button" id="searchClearBtn" class="search-clear-btn" style="display:none;" aria-label="Clear search">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <button type="submit" class="search-submit-btn" id="searchSubmitBtn">Search</button>
+        </form>
+        <!-- Auto Suggestions Dropdown -->
+        <div class="search-suggestions" id="searchSuggestions" style="display:none;"></div>
+      </div>
+
+      <!-- Header Action Controls -->
+      <div class="header-actions">
+        
+        <!-- Wishlist Button -->
+        <button type="button" class="action-btn" id="headerWishlistBtn" title="Wishlist" aria-label="View Wishlist">
+          <div class="action-icon-wrap">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count" id="wishlistCountBadge">0</span>
+          </div>
+          <span class="action-label">Wishlist</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button type="button" class="action-btn action-cart-btn" id="headerCartBtn" title="Shopping Cart" aria-label="View Shopping Cart">
+          <div class="action-icon-wrap">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count" id="cartCountBadge">0</span>
+          </div>
+          <div class="cart-label-group">
+            <span class="action-label">My Cart</span>
+            <span class="cart-total-preview" id="cartTotalPreview">₹0</span>
+          </div>
+        </button>
+
+        <!-- User Account / Login Button -->
+        <button type="button" class="action-btn action-user-btn" id="headerAccountBtn" title="My Account" aria-label="Account Settings">
+          <div class="action-icon-wrap user-avatar-wrap" id="userAvatarWrap">
+            <i class="fa-regular fa-user" id="userAvatarIcon"></i>
+          </div>
+          <div class="user-label-group">
+            <span class="action-label" id="userGreetingLabel">Sign In</span>
+            <span class="user-subtext" id="userSubtext">My Account</span>
+          </div>
+        </button>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars" id="menuToggleIcon"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Category / Navigation Bar -->
+    <nav class="site-nav" id="siteNav">
+      <div class="container nav-content">
+        
+        <!-- All Categories Dropdown Button -->
+        <div class="nav-dropdown-wrapper">
+          <button type="button" class="category-browse-btn" id="browseCategoryBtn">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Browse Categories</span>
+            <i class="fa-solid fa-chevron-down chevron-icon"></i>
+          </button>
+          <div class="category-megamenu" id="categoryMegamenu">
+            <a href="#catalog" class="mega-item" data-category="smartphones">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <div>
+                <strong>Smartphones</strong>
+                <span>iPhone, Galaxy, Pixel, OnePlus</span>
+              </div>
+            </a>
+            <a href="#catalog" class="mega-item" data-category="laptops">
+              <i class="fa-solid fa-laptop"></i>
+              <div>
+                <strong>Laptops & Tablets</strong>
+                <span>MacBook, Dell XPS, HP Spectre, iPad</span>
+              </div>
+            </a>
+            <a href="#catalog" class="mega-item" data-category="audio">
+              <i class="fa-solid fa-headphones"></i>
+              <div>
+                <strong>Audio & Sound</strong>
+                <span>Headphones, ANC Earbuds, Speakers</span>
+              </div>
+            </a>
+            <a href="#catalog" class="mega-item" data-category="wearables">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <strong>Wearables & Fitness</strong>
+                <span>Smartwatches, Fitness Bands</span>
+              </div>
+            </a>
+            <a href="#catalog" class="mega-item" data-category="accessories">
+              <i class="fa-solid fa-plug-circle-bolt"></i>
+              <div>
+                <strong>Accessories</strong>
+                <span>Fast Chargers, Power Banks, Cases</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Links -->
+        <ul class="nav-links" id="primaryNavLinks">
+          <li><a href="#home" class="nav-link active" data-view="home">Home</a></li>
+          <li><a href="#catalog" class="nav-link" data-view="catalog" data-category="smartphones">Smartphones</a></li>
+          <li><a href="#catalog" class="nav-link" data-view="catalog" data-category="laptops">Laptops & Tablets</a></li>
+          <li><a href="#catalog" class="nav-link" data-view="catalog" data-category="audio">Audio & Sound</a></li>
+          <li><a href="#catalog" class="nav-link" data-view="catalog" data-category="wearables">Wearables</a></li>
+          <li><a href="#catalog" class="nav-link" data-view="catalog" data-category="accessories">Accessories</a></li>
+          <li><a href="#deals" class="nav-link deal-link" data-view="deals"><i class="fa-solid fa-tag"></i> Today's Deals</a></li>
+          <li><a href="#about" class="nav-link" data-view="about">About Us</a></li>
+          <li><a href="#contact" class="nav-link" data-view="contact">Contact</a></li>
+        </ul>
+
+        <!-- Fast Help Pill -->
+        <div class="nav-help-pill">
+          <i class="fa-solid fa-phone-volume"></i>
+          <span><span class="support-label">Support: </span><strong>+91 98765 43210</strong></span>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer-overlay" id="mobileDrawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-logo">
+        <div class="logo-icon-box small">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+        <span class="logo-title">TECH<span class="text-accent">WORLD</span></span>
+      </div>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Search Form -->
+    <div class="mobile-search-box">
+      <form id="mobileSearchForm">
+        <input type="search" id="mobileSearchInput" placeholder="Search gadgets & electronics..." aria-label="Mobile Search">
+        <button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+    </div>
+
+    <!-- Mobile Navigation Links -->
+    <div class="mobile-drawer-nav">
+      <p class="drawer-section-title">CATEGORIES & SECTIONS</p>
+      <ul class="mobile-nav-list" id="mobileNavList">
+        <li><a href="#home" class="mobile-nav-link" data-view="home"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#catalog" class="mobile-nav-link" data-view="catalog" data-category="all"><i class="fa-solid fa-cubes"></i> All Products</a></li>
+        <li><a href="#catalog" class="mobile-nav-link" data-view="catalog" data-category="smartphones"><i class="fa-solid fa-mobile-screen-button"></i> Smartphones</a></li>
+        <li><a href="#catalog" class="mobile-nav-link" data-view="catalog" data-category="laptops"><i class="fa-solid fa-laptop"></i> Laptops & Tablets</a></li>
+        <li><a href="#catalog" class="mobile-nav-link" data-view="catalog" data-category="audio"><i class="fa-solid fa-headphones"></i> Audio & Sound</a></li>
+        <li><a href="#catalog" class="mobile-nav-link" data-view="catalog" data-category="wearables"><i class="fa-solid fa-clock"></i> Wearables</a></li>
+        <li><a href="#catalog" class="mobile-nav-link" data-view="catalog" data-category="accessories"><i class="fa-solid fa-plug-circle-bolt"></i> Accessories</a></li>
+        <li><a href="#deals" class="mobile-nav-link text-deal" data-view="deals"><i class="fa-solid fa-fire"></i> Flash Deals & Offers</a></li>
+        <li><a href="#track-order" class="mobile-nav-link" data-view="track-order"><i class="fa-solid fa-truck-fast"></i> Order Tracking</a></li>
+        <li><a href="#account" class="mobile-nav-link" data-view="account"><i class="fa-solid fa-user-gear"></i> My Account & Orders</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-view="about"><i class="fa-solid fa-circle-info"></i> About TechWorld</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-view="contact"><i class="fa-solid fa-envelope"></i> Contact Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Mobile Drawer Footer Info -->
+    <div class="mobile-drawer-footer">
+      <div class="mobile-user-status" id="mobileUserStatus">
+        <i class="fa-regular fa-circle-user"></i>
+        <div>
+          <strong id="mobileUserName">Guest User</strong>
+          <span>Shop or sign in to track orders</span>
+        </div>
+      </div>
+      <button type="button" class="btn btn-outline btn-block" id="mobileAccountActionBtn">Sign In / Register</button>
+    </div>
+  </aside>
+
+  <!-- MAIN VIEW CONTAINER (Dynamic Single Page Architecture) -->
+  <main id="appMain" class="main-content">
+    
+    <!-- VIEW 1: HOME VIEW -->
+    <section id="view-home" class="app-view active-view">
+      
+      <!-- HERO BANNER SECTION -->
+      <section class="hero-section" id="heroSection">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="hero-tag">
+              <i class="fa-solid fa-sparkles"></i> NEXT-GEN ELECTRONICS STORE
+            </div>
+            <h1 class="hero-heading">
+              Power Your Digital Life with <span class="text-gradient">Cutting-Edge Tech</span>
+            </h1>
+            <p class="hero-subtext">
+              Discover flagship smartphones, high-performance laptops, immersive noise-canceling audio, and smart gear engineered for peak lifestyle and productivity.
+            </p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-primary btn-lg" id="heroShopNowBtn">
+                <i class="fa-solid fa-bag-shopping"></i> Explore Gadgets
+              </button>
+              <button type="button" class="btn btn-secondary btn-lg" id="heroDealsBtn">
+                <i class="fa-solid fa-tag"></i> Today's Deals <span class="badge-mini">40% OFF</span>
+              </button>
+            </div>
+            
+            <!-- Trust Highlights in Hero -->
+            <div class="hero-features-row">
+              <div class="hero-feature-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>100% Genuine 1-Yr Warranty</span>
+              </div>
+              <div class="hero-feature-item">
+                <i class="fa-solid fa-truck-bolt"></i>
+                <span>Express Dispatch & Free Shipping</span>
+              </div>
+              <div class="hero-feature-item">
+                <i class="fa-solid fa-rotate-left"></i>
+                <span>7 Days Easy Return Policy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Banner Carousel/Card -->
+          <div class="hero-visual">
+            <div class="hero-card-featured">
+              <div class="hero-card-badge">HOT RELEASE 2026</div>
+              <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=900&auto=format&fit=crop&q=80" alt="iPhone 15 Pro Titanium" class="hero-product-img" id="heroMainImg" loading="eager">
+              </div>
+              <div class="hero-card-meta">
+                <div class="hero-product-info">
+                  <span class="hero-prod-cat">Flagship Smartphone</span>
+                  <h3 class="hero-prod-title">Apple iPhone 15 Pro Max</h3>
+                  <div class="hero-price-row">
+                    <span class="hero-price">₹1,34,900</span>
+                    <span class="hero-old-price">₹1,59,900</span>
+                    <span class="discount-pill">Save ₹25,000</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-accent btn-sm hero-quick-add" data-id="1" id="heroQuickAddBtn">
+                  <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SHOP BY CATEGORIES SECTION -->
+      <section class="section categories-section" id="categoriesSection">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">EXPLORE OUR COLLECTIONS</span>
+              <h2 class="section-title">Popular Product Categories</h2>
+            </div>
+            <a href="#catalog" class="view-all-link" data-view="catalog" data-category="all">
+              View All Products <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="categories-grid" id="categoriesGrid">
+            
+            <div class="category-card" data-category="smartphones" tabindex="0">
+              <div class="cat-icon-box bg-blue-subtle">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+              </div>
+              <div class="cat-content">
+                <h3 class="cat-title">Smartphones</h3>
+                <p class="cat-desc">Flagship 5G devices from Apple, Samsung, Google, OnePlus & Xiaomi</p>
+                <span class="cat-count">11 Flagship Models</span>
+              </div>
+              <div class="cat-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+
+            <div class="category-card" data-category="laptops" tabindex="0">
+              <div class="cat-icon-box bg-purple-subtle">
+                <i class="fa-solid fa-laptop"></i>
+              </div>
+              <div class="cat-content">
+                <h3 class="cat-title">Laptops & Tablets</h3>
+                <p class="cat-desc">MacBook Pro, Dell XPS, HP Spectre, iPad Pro & ThinkPad</p>
+                <span class="cat-count">11 Workstations & Tabs</span>
+              </div>
+              <div class="cat-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+
+            <div class="category-card" data-category="audio" tabindex="0">
+              <div class="cat-icon-box bg-cyan-subtle">
+                <i class="fa-solid fa-headphones"></i>
+              </div>
+              <div class="cat-content">
+                <h3 class="cat-title">Audio & Sound</h3>
+                <p class="cat-desc">Studio ANC headphones, wireless earbuds & high-fidelity speakers</p>
+                <span class="cat-count">7 Audio Devices</span>
+              </div>
+              <div class="cat-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+
+            <div class="category-card" data-category="wearables" tabindex="0">
+              <div class="cat-icon-box bg-emerald-subtle">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="cat-content">
+                <h3 class="cat-title">Wearables</h3>
+                <p class="cat-desc">Apple Watch Ultra, Galaxy Watch 6, Garmin & Fitbit fitness gear</p>
+                <span class="cat-count">4 Smart Trackers</span>
+              </div>
+              <div class="cat-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+
+            <div class="category-card" data-category="accessories" tabindex="0">
+              <div class="cat-icon-box bg-amber-subtle">
+                <i class="fa-solid fa-plug-circle-bolt"></i>
+              </div>
+              <div class="cat-content">
+                <h3 class="cat-title">Accessories</h3>
+                <p class="cat-desc">High-speed GaN chargers, power banks, mechanical keyboards & mice</p>
+                <span class="cat-count">11 Essential Gear</span>
+              </div>
+              <div class="cat-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- FLASH DEALS OF THE DAY SECTION -->
+      <section class="section deals-section" id="dealsSection">
+        <div class="container">
+          <div class="deals-banner">
+            <div class="deals-header-row">
+              <div class="deals-intro">
+                <span class="deal-pill"><i class="fa-solid fa-fire"></i> LIMITED TIME OFFER</span>
+                <h2 class="deal-main-title">Mega Flash Deals & Steals</h2>
+                <p class="deal-subtitle">Grab top-rated electronics at unbeatable markdown prices before stock runs out!</p>
+              </div>
+              <div class="countdown-card">
+                <span class="countdown-label">DEALS END IN:</span>
+                <div class="countdown-timer" id="flashTimer">
+                  <div class="timer-box"><span class="timer-num" id="timerHours">08</span><span class="timer-unit">HRS</span></div>
+                  <span class="timer-colon">:</span>
+                  <div class="timer-box"><span class="timer-num" id="timerMinutes">45</span><span class="timer-unit">MIN</span></div>
+                  <span class="timer-colon">:</span>
+                  <div class="timer-box"><span class="timer-num" id="timerSeconds">30</span><span class="timer-unit">SEC</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Deals Grid -->
+            <div class="products-grid deals-products-grid" id="dealsProductsGrid">
+              <!-- Dynamically populated from JS with high discount items -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PRODUCTS & TABS SECTION -->
+      <section class="section featured-section" id="featuredSection">
+        <div class="container">
+          <div class="section-header featured-header">
+            <div>
+              <span class="section-eyebrow">HANDPICKED GADGETS</span>
+              <h2 class="section-title">Featured Products</h2>
+            </div>
+            
+            <!-- Category Filter Tabs -->
+            <div class="filter-tabs-pills" id="featuredFilterTabs">
+              <button type="button" class="tab-pill active" data-filter="all">All</button>
+              <button type="button" class="tab-pill" data-filter="smartphones">Smartphones</button>
+              <button type="button" class="tab-pill" data-filter="laptops">Laptops</button>
+              <button type="button" class="tab-pill" data-filter="audio">Audio</button>
+              <button type="button" class="tab-pill" data-filter="wearables">Wearables</button>
+              <button type="button" class="tab-pill" data-filter="accessories">Accessories</button>
+            </div>
+          </div>
+
+          <!-- Featured Product Cards Grid -->
+          <div class="products-grid" id="featuredProductsGrid">
+            <!-- Rendered via JavaScript -->
+          </div>
+
+          <div class="section-footer-cta">
+            <button type="button" class="btn btn-outline btn-lg" id="exploreAllCatalogBtn">
+              View Complete Catalogue (23+ Products) <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- LATEST GADGETS & INNOVATIONS BANNER -->
+      <section class="section promo-banner-section">
+        <div class="container">
+          <div class="promo-dual-grid">
+            
+            <div class="promo-card promo-card-dark">
+              <div class="promo-content">
+                <span class="promo-tag">STUDIO SOUND</span>
+                <h3>Xiaomi Redmi Note 13 Pro+ 5G</h3>
+                <p>200MP OIS ultra-clear camera, 1.5K curved AMOLED 120Hz display.</p>
+                <div class="promo-price-group">
+                  <span>Special Price: <strong>₹31,999</strong></span>
+                </div>
+                <button type="button" class="btn btn-accent btn-sm quick-view-trigger" data-id="11">View Specifications</button>
+              </div>
+              <div class="promo-img-box">
+                <img src="https://static0.pocketnowimages.com/wordpress/wp-content/uploads/wm/2024/01/redmi-note-13-pro-plus-review-pocketnow-5.jpg?w=1600&h=900&fit=crop" alt="Sony Headphones" loading="lazy">
+              </div>
+            </div>
+
+            <div class="promo-card promo-card-blue">
+              <div class="promo-content">
+                <span class="promo-tag">WORKSTATION POWER</span>
+                <h3>Apple iPhone 15</h3>
+                <p>Dynamic Island comes to iPhone 15, along with a 48MP Main camera with 2x Telephoto</p>
+                <div class="promo-price-group">
+                  <span>From: <strong>₹71,999</strong></span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm quick-view-trigger" data-id="6">View Specifications</button>
+              </div>
+              <div class="promo-img-box">
+                <img src="https://cdn.mos.cms.futurecdn.net/yDn3ZSXu9eSBxmXQDZ4PCF.jpg" alt="MacBook Pro" loading="lazy">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- POPULAR / BEST SELLERS SECTION -->
+      <section class="section popular-section" id="popularSection">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">TOP RATED BY CUSTOMERS</span>
+              <h2 class="section-title">Best Selling Gadgets</h2>
+            </div>
+            <span class="badge-pill bg-blue-subtle"><i class="fa-solid fa-star text-warning"></i> 4.7+ Average Rating</span>
+          </div>
+
+          <div class="products-grid" id="popularProductsGrid">
+            <!-- Rendered via JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US / TRUST & BENEFITS SECTION -->
+      <section class="section trust-section" id="trustSection">
+        <div class="container">
+          <div class="trust-grid">
+            
+            <div class="trust-card">
+              <div class="trust-icon-box">
+                <i class="fa-solid fa-box-open"></i>
+              </div>
+              <h4>100% Genuine Products</h4>
+              <p>Direct brand sourcing with authentic manufacturer warranty and sealed box delivery.</p>
+            </div>
+
+            <div class="trust-card">
+              <div class="trust-icon-box">
+                <i class="fa-solid fa-truck-fast"></i>
+              </div>
+              <h4>Express 2-Day Delivery</h4>
+              <p>Free standard and priority shipping on all orders over ₹999 across all Indian PIN codes.</p>
+            </div>
+
+            <div class="trust-card">
+              <div class="trust-icon-box">
+                <i class="fa-solid fa-shield-check"></i>
+              </div>
+              <h4>Secure Payment Options</h4>
+              <p>Full support for instant UPI, Cards, NetBanking, and Cash on Delivery with safety check.</p>
+            </div>
+
+            <div class="trust-card">
+              <div class="trust-icon-box">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <h4>Expert Tech Support</h4>
+              <p>Dedicated customer support team available 24/7 via chat, phone, and email to assist you.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CUSTOMER REVIEWS & TESTIMONIALS SECTION -->
+      <section class="section reviews-section" id="testimonialsSection">
+        <div class="container">
+          <div class="section-header text-center-header">
+            <span class="section-eyebrow">COMMUNITY FEEDBACK</span>
+            <h2 class="section-title">What Tech Enthusiasts Say</h2>
+            <p class="section-desc">Over 50,000+ satisfied customers rely on TechWorld for their gadget upgrades.</p>
+          </div>
+
+          <div class="testimonials-grid">
+            
+            <div class="testimonial-card">
+              <div class="test-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="test-quote">"Ordered the Samsung S24 Ultra and received it within 36 hours in Bengaluru. Pristine packaging, registered warranty on Samsung Members right away!"</p>
+              <div class="test-user">
+                <div class="test-avatar">RK</div>
+                <div>
+                  <strong>Rahul Kapoor</strong>
+                  <span>Verified Buyer • Bengaluru</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="test-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="test-quote">"The MacBook Pro M3 Max has transformed my 4K video editing workflow. Genuine Indian retail unit, seamless checkout experience."</p>
+              <div class="test-user">
+                <div class="test-avatar">PS</div>
+                <div>
+                  <strong>Priya Sharma</strong>
+                  <span>Software Architect • Pune</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="test-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p class="test-quote">"Sony WH-1000XM5 headphones were delivered in immaculate condition. Used coupon TECH10 and saved a solid chunk of cash!"</p>
+              <div class="test-user">
+                <div class="test-avatar">AV</div>
+                <div>
+                  <strong>Aniket Verma</strong>
+                  <span>Music Producer • Delhi NCR</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER SUBSCRIPTION -->
+      <section class="section newsletter-section">
+        <div class="container">
+          <div class="newsletter-card">
+            <div class="newsletter-content">
+              <div class="news-icon-circle"><i class="fa-solid fa-envelope-open-text"></i></div>
+              <div>
+                <h3>Stay Ahead with Tech Insights</h3>
+                <p>Subscribe for exclusive early-bird tech drops, secret discount vouchers, and gadget reviews.</p>
+              </div>
+            </div>
+            <form class="newsletter-form" id="newsletterForm">
+              <div class="newsletter-input-group">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Newsletter email">
+                <button type="submit" class="btn btn-primary" id="newsletterSubmitBtn">Subscribe Now</button>
+              </div>
+              <small class="privacy-note"><i class="fa-solid fa-lock"></i> No spam ever. Unsubscribe anytime with 1 click.</small>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- VIEW 2: PRODUCT CATALOGUE / SHOP VIEW -->
+    <section id="view-catalog" class="app-view">
+      <div class="container catalog-layout-container">
+        
+        <!-- Breadcrumb & Page Title -->
+        <div class="catalog-top-banner">
+          <div class="breadcrumbs">
+            <a href="#home" class="breadcrumb-link" data-view="home">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span class="breadcrumb-current" id="catalogBreadcrumbCurrent">All Electronics</span>
+          </div>
+          <div class="catalog-heading-row">
+            <div>
+              <h1 class="catalog-title" id="catalogMainTitle">Product Catalogue</h1>
+              <p class="catalog-subtitle" id="catalogSubtitle">Showing all premium electronics and verified gadgets</p>
+            </div>
+            <button type="button" class="btn btn-outline mobile-filter-toggle-btn" id="mobileFilterToggleBtn">
+              <i class="fa-solid fa-sliders"></i> Filter & Sort
+            </button>
+          </div>
+        </div>
+
+        <div class="catalog-main-layout">
+          
+          <!-- FILTERS SIDEBAR -->
+          <aside class="catalog-sidebar" id="catalogSidebar">
+            <div class="sidebar-header">
+              <h3><i class="fa-solid fa-sliders"></i> Filters</h3>
+              <button type="button" class="btn-text" id="clearAllFiltersBtn">Reset All</button>
+              <button type="button" class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close Filters">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <!-- Search inside Catalog -->
+            <div class="filter-group">
+              <label class="filter-title" for="catalogSearchInput">Keyword Search</label>
+              <div class="sidebar-search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="catalogSearchInput" placeholder="Filter by name or specs...">
+              </div>
+            </div>
+
+            <!-- Categories Filter -->
+            <div class="filter-group">
+              <span class="filter-title">Category</span>
+              <div class="filter-options-list" id="categoryFilterList">
+                <label class="checkbox-label">
+                  <input type="radio" name="filterCategoryRadio" value="all" checked>
+                  <span class="custom-radio"></span>
+                  <span class="label-text">All Categories</span>
+                  <span class="count-badge" id="countCatAll">44</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterCategoryRadio" value="smartphones">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">Smartphones</span>
+                  <span class="count-badge" id="countCatSmartphones">11</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterCategoryRadio" value="laptops">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">Laptops & Tablets</span>
+                  <span class="count-badge" id="countCatLaptops">11</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterCategoryRadio" value="audio">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">Audio & Sound</span>
+                  <span class="count-badge" id="countCatAudio">7</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterCategoryRadio" value="wearables">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">Wearables</span>
+                  <span class="count-badge" id="countCatWearables">4</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterCategoryRadio" value="accessories">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">Accessories</span>
+                  <span class="count-badge" id="countCatAccessories">11</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Brand Filter -->
+            <div class="filter-group">
+              <span class="filter-title">Brand</span>
+              <div class="filter-options-list filter-scroll-box" id="brandFilterList">
+                <!-- Dynamically populated from JS -->
+              </div>
+            </div>
+
+            <!-- Price Range Filter -->
+            <div class="filter-group">
+              <span class="filter-title">Price Range (₹)</span>
+              <div class="price-slider-wrapper">
+                <input type="range" id="priceRangeSlider" min="1000" max="300000" step="2000" value="300000" class="range-slider">
+                <div class="price-range-labels">
+                  <span>Min: ₹1,000</span>
+                  <span id="priceSliderVal">Max: ₹3,00,000</span>
+                </div>
+              </div>
+              <div class="price-inputs-row">
+                <div class="price-input-field">
+                  <span>₹</span>
+                  <input type="number" id="priceMinInput" placeholder="Min" min="0" value="0">
+                </div>
+                <span class="price-sep">to</span>
+                <div class="price-input-field">
+                  <span>₹</span>
+                  <input type="number" id="priceMaxInput" placeholder="Max" min="0" value="300000">
+                </div>
+              </div>
+            </div>
+
+            <!-- Stock Status Filter -->
+            <div class="filter-group">
+              <span class="filter-title">Availability</span>
+              <div class="filter-options-list">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="filterInStockOnly" value="in-stock">
+                  <span class="custom-checkbox"></span>
+                  <span class="label-text">In Stock & Ready to Ship</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="filterDealsOnly" value="on-sale">
+                  <span class="custom-checkbox"></span>
+                  <span class="label-text">On Sale / Discounted</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Customer Rating Filter -->
+            <div class="filter-group">
+              <span class="filter-title">Customer Rating</span>
+              <div class="filter-options-list">
+                <label class="checkbox-label">
+                  <input type="radio" name="filterRatingRadio" value="0" checked>
+                  <span class="custom-radio"></span>
+                  <span class="label-text">All Ratings</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterRatingRadio" value="4.8">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">4.8 ★ & Above</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterRatingRadio" value="4.5">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">4.5 ★ & Above</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="radio" name="filterRatingRadio" value="4.0">
+                  <span class="custom-radio"></span>
+                  <span class="label-text">4.0 ★ & Above</span>
+                </label>
+              </div>
+            </div>
+
+          </aside>
+
+          <!-- CATALOG PRODUCT GRID & CONTROLS -->
+          <section class="catalog-products-column">
+            
+            <!-- Controls Bar: Item Count, Active Filter Chips, Sorting -->
+            <div class="catalog-controls-bar">
+              <div class="results-count-wrapper">
+                <span class="results-text" id="catalogResultsCount">Showing <strong>23</strong> products</span>
+              </div>
+
+              <!-- Active filter tags/chips -->
+              <div class="active-filter-chips" id="activeFilterChips"></div>
+
+              <!-- Sorting Dropdown -->
+              <div class="sort-wrapper">
+                <label for="catalogSortSelect" class="sort-label">Sort by:</label>
+                <select id="catalogSortSelect" class="sort-select">
+                  <option value="featured">Featured / Recommended</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating-desc">Customer Rating (Highest)</option>
+                  <option value="name-asc">Product Name (A to Z)</option>
+                  <option value="discount-desc">Biggest Discount</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Products Listing Grid -->
+            <div class="products-grid catalog-grid" id="catalogProductsGrid">
+              <!-- Dynamically populated from JS -->
+            </div>
+
+            <!-- Empty State if No Match -->
+            <div class="empty-state-card" id="catalogEmptyState" style="display:none;">
+              <div class="empty-icon-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+              <h3>No Gadgets Match Your Filter</h3>
+              <p>We couldn't find any products matching your specific combination of filters and search keywords.</p>
+              <button type="button" class="btn btn-primary" id="emptyStateResetBtn">
+                <i class="fa-solid fa-rotate-left"></i> Reset All Filters
+              </button>
+            </div>
+
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: TODAY'S DEALS VIEW -->
+    <section id="view-deals" class="app-view">
+      <div class="container deals-page-container">
+        <div class="deals-page-hero">
+          <div class="deals-page-badge"><i class="fa-solid fa-bolt"></i> SPECIAL PROMOTIONS</div>
+          <h1>Flash Sales & Exclusive Offers</h1>
+          <p>Handpicked discounts on premium electronics. Prices valid while daily inventory lasts.</p>
+        </div>
+        <div class="products-grid" id="dealsViewProductsGrid">
+          <!-- Populated from JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: USER ACCOUNT & ORDERS VIEW -->
+    <section id="view-account" class="app-view">
+      <div class="container account-page-container">
+        
+        <!-- Account Header Card -->
+        <div class="account-header-card">
+          <div class="account-user-profile">
+            <div class="user-big-avatar" id="accountAvatar">JD</div>
+            <div class="user-big-meta">
+              <h2 id="accountUserName">John Doe</h2>
+              <p><i class="fa-regular fa-envelope"></i> <span id="accountUserEmail">john.doe@techworld.com</span> • <i class="fa-solid fa-phone"></i> <span id="accountUserPhone">+91 98765 43210</span></p>
+              <span class="badge-pill bg-blue-subtle"><i class="fa-solid fa-medal"></i> TechWorld VIP Gold Member</span>
+            </div>
+          </div>
+          <div class="account-header-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="accountLogoutBtn">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i> Sign Out
+            </button>
+          </div>
+        </div>
+
+        <!-- Account Tab Navigation -->
+        <div class="account-tabs-nav">
+          <button type="button" class="account-tab active" data-tab="orders">
+            <i class="fa-solid fa-box"></i> My Orders (<span id="accountOrdersCount">0</span>)
+          </button>
+          <button type="button" class="account-tab" data-tab="wishlist">
+            <i class="fa-regular fa-heart"></i> Saved Wishlist (<span id="accountWishlistCount">0</span>)
+          </button>
+          <button type="button" class="account-tab" data-tab="addresses">
+            <i class="fa-solid fa-location-dot"></i> Saved Addresses
+          </button>
+          <button type="button" class="account-tab" data-tab="profile">
+            <i class="fa-regular fa-user"></i> Profile Settings
+          </button>
+        </div>
+
+        <!-- Tab 1: Orders History -->
+        <div class="account-tab-panel active" id="tabPanelOrders">
+          <div class="tab-panel-header">
+            <h3>Order History</h3>
+            <p>Track current orders, inspect simulated shipping stages, or download invoice receipts.</p>
+          </div>
+          <div class="orders-list-container" id="ordersListContainer">
+            <!-- Dynamic Orders from JS -->
+          </div>
+        </div>
+
+        <!-- Tab 2: Wishlist -->
+        <div class="account-tab-panel" id="tabPanelWishlist">
+          <div class="tab-panel-header">
+            <h3>My Wishlist Items</h3>
+            <p>Gadgets you've saved for future consideration.</p>
+          </div>
+          <div class="products-grid" id="accountWishlistGrid">
+            <!-- Wishlist cards -->
+          </div>
+        </div>
+
+        <!-- Tab 3: Saved Addresses -->
+        <div class="account-tab-panel" id="tabPanelAddresses">
+          <div class="tab-panel-header flex-between">
+            <div>
+              <h3>Shipping Addresses</h3>
+              <p>Manage your saved home and office delivery destinations.</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="addNewAddressBtn">
+              <i class="fa-solid fa-plus"></i> Add New Address
+            </button>
+          </div>
+          <div class="addresses-grid" id="savedAddressesGrid">
+            <!-- Saved addresses cards -->
+          </div>
+        </div>
+
+        <!-- Tab 4: Profile Settings -->
+        <div class="account-tab-panel" id="tabPanelProfile">
+          <div class="tab-panel-header">
+            <h3>Personal Information</h3>
+            <p>Update your display name, contact phone number, and simulated security settings.</p>
+          </div>
+          <form class="profile-form" id="profileForm">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="profileFullName">Full Name</label>
+                <input type="text" id="profileFullName" value="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="profileEmail">Email Address</label>
+                <input type="email" id="profileEmail" value="john.doe@techworld.com" required>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="profilePhone">Phone Number</label>
+                <input type="tel" id="profilePhone" value="+91 98765 43210" required>
+              </div>
+              <div class="form-group">
+                <label for="profileCity">Primary City</label>
+                <input type="text" id="profileCity" value="Bengaluru, Karnataka">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" id="saveProfileBtn">Save Changes</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIEW 5: ORDER TRACKING TOOL -->
+    <section id="view-track-order" class="app-view">
+      <div class="container tracking-page-container">
+        
+        <div class="tracking-search-card">
+          <div class="track-header">
+            <div class="track-icon-box"><i class="fa-solid fa-location-crosshairs"></i></div>
+            <div>
+              <h2>Track Your Tech Order</h2>
+              <p>Enter your TechWorld order identifier to check live dispatch milestones and delivery estimates.</p>
+            </div>
+          </div>
+
+          <form class="tracking-search-form" id="trackingSearchForm">
+            <div class="track-input-group">
+              <input type="text" id="trackOrderIdInput" placeholder="e.g. TW-2026-89421 or sample order ID" required aria-label="Order ID">
+              <button type="submit" class="btn btn-primary" id="trackSubmitBtn">
+                <i class="fa-solid fa-truck-fast"></i> Track Package
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tracking Visual Timeline Result -->
+        <div class="tracking-result-card" id="trackingResultCard" style="display:none;">
+          <div class="track-result-header">
+            <div>
+              <span class="track-order-num" id="trackResultOrderId">Order #TW-2026-89421</span>
+              <h3 id="trackResultTitle">Package In Transit</h3>
+              <p id="trackResultEst">Estimated Delivery: <strong>Wednesday, Aug 20, 2026</strong></p>
+            </div>
+            <div class="carrier-badge">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>TechExpress Logistics (Air Courier)</span>
+            </div>
+          </div>
+
+          <!-- Progress Visualizer 4 Stages -->
+          <div class="tracking-milestones">
+            
+            <div class="milestone-step step-done" id="msStep1">
+              <div class="milestone-icon"><i class="fa-solid fa-check"></i></div>
+              <div class="milestone-text">
+                <strong>Order Confirmed</strong>
+                <span id="msTime1">Aug 17, 10:15 AM</span>
+              </div>
+            </div>
+
+            <div class="milestone-line line-done" id="msLine1"></div>
+
+            <div class="milestone-step step-done" id="msStep2">
+              <div class="milestone-icon"><i class="fa-solid fa-box"></i></div>
+              <div class="milestone-text">
+                <strong>Packed & Quality Tested</strong>
+                <span id="msTime2">Aug 17, 02:40 PM</span>
+              </div>
+            </div>
+
+            <div class="milestone-line line-done" id="msLine2"></div>
+
+            <div class="milestone-step step-active" id="msStep3">
+              <div class="milestone-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <div class="milestone-text">
+                <strong>Shipped / In Transit</strong>
+                <span id="msTime3">Hub Departure (Bengaluru Air Cargo)</span>
+              </div>
+            </div>
+
+            <div class="milestone-line" id="msLine3"></div>
+
+            <div class="milestone-step" id="msStep4">
+              <div class="milestone-icon"><i class="fa-solid fa-house-chimney"></i></div>
+              <div class="milestone-text">
+                <strong>Out for Delivery</strong>
+                <span id="msTime4">Expected Soon</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Tracking Package Details Items -->
+          <div class="track-items-summary" id="trackItemsSummary">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIEW 6: CHECKOUT SIMULATION VIEW -->
+    <section id="view-checkout" class="app-view">
+      <div class="container checkout-container">
+        
+        <div class="checkout-header-banner">
+          <div class="breadcrumbs">
+            <a href="#cart" class="breadcrumb-link" id="checkoutBackToCartLink"><i class="fa-solid fa-arrow-left"></i> Return to Cart</a>
+          </div>
+          <h1>Simulated Secure Checkout</h1>
+          <p class="checkout-subtitle"><i class="fa-solid fa-shield-check text-success"></i> 256-bit Simulated Encrypted Checkout • No real money is charged</p>
+        </div>
+
+        <div class="checkout-grid">
+          
+          <!-- Left Column: Checkout Forms -->
+          <div class="checkout-forms-column">
+            
+            <form id="checkoutForm" novalidate>
+              
+              <!-- STEP 1: Customer Contact Information -->
+              <div class="checkout-card">
+                <div class="checkout-card-header">
+                  <div class="step-badge">1</div>
+                  <h3>Customer Contact Details</h3>
+                </div>
+                <div class="checkout-card-body">
+                  <div class="form-row-2">
+                    <div class="form-group">
+                      <label for="checkoutFullName">Full Name <span class="required">*</span></label>
+                      <input type="text" id="checkoutFullName" placeholder="e.g. Rahul Sharma" required>
+                      <span class="field-error" id="errCheckoutFullName">Please enter your full name.</span>
+                    </div>
+                    <div class="form-group">
+                      <label for="checkoutPhone">Phone Number <span class="required">*</span></label>
+                      <input type="tel" id="checkoutPhone" placeholder="10-digit mobile number" maxlength="10" required>
+                      <span class="field-error" id="errCheckoutPhone">Please enter a valid 10-digit mobile number.</span>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="checkoutEmail">Email Address <span class="required">*</span></label>
+                    <input type="email" id="checkoutEmail" placeholder="e.g. rahul.sharma@example.com" required>
+                    <span class="field-error" id="errCheckoutEmail">Please enter a valid email address.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 2: Shipping & Delivery Address -->
+              <div class="checkout-card">
+                <div class="checkout-card-header">
+                  <div class="step-badge">2</div>
+                  <h3>Shipping & Delivery Address</h3>
+                </div>
+                <div class="checkout-card-body">
+                  <div class="form-group">
+                    <label for="checkoutAddress">Street Address / Flat / Building <span class="required">*</span></label>
+                    <input type="text" id="checkoutAddress" placeholder="e.g. Flat 402, Tech Heights, Outer Ring Road" required>
+                    <span class="field-error" id="errCheckoutAddress">Please enter your complete street address.</span>
+                  </div>
+                  <div class="form-row-3">
+                    <div class="form-group">
+                      <label for="checkoutCity">City <span class="required">*</span></label>
+                      <input type="text" id="checkoutCity" placeholder="e.g. Bengaluru" required>
+                      <span class="field-error" id="errCheckoutCity">City required.</span>
+                    </div>
+                    <div class="form-group">
+                      <label for="checkoutState">State <span class="required">*</span></label>
+                      <select id="checkoutState" required>
+                        <option value="">Select State</option>
+                        <option value="Karnataka" selected>Karnataka</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Delhi NCR">Delhi NCR</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="West Bengal">West Bengal</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="checkoutPincode">PIN Code <span class="required">*</span></label>
+                      <input type="text" id="checkoutPincode" placeholder="6-digit PIN" maxlength="6" value="560103" required>
+                      <span class="field-error" id="errCheckoutPincode">Enter 6-digit PIN.</span>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label>Address Type</label>
+                    <div class="radio-pill-group">
+                      <label class="radio-pill">
+                        <input type="radio" name="addressTypeRadio" value="Home" checked>
+                        <span><i class="fa-solid fa-house"></i> Home</span>
+                      </label>
+                      <label class="radio-pill">
+                        <input type="radio" name="addressTypeRadio" value="Work">
+                        <span><i class="fa-solid fa-briefcase"></i> Work / Office</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 3: Payment Method Selection (Simulated) -->
+              <div class="checkout-card">
+                <div class="checkout-card-header">
+                  <div class="step-badge">3</div>
+                  <h3>Select Payment Method (Simulation)</h3>
+                </div>
+                <div class="checkout-card-body">
+                  
+                  <div class="payment-method-selector">
+                    
+                    <!-- UPI Radio -->
+                    <label class="payment-option-card active" data-method="upi">
+                      <input type="radio" name="paymentMethodRadio" value="upi" checked>
+                      <div class="payment-opt-content">
+                        <div class="payment-opt-title">
+                          <i class="fa-solid fa-mobile-screen text-accent"></i>
+                          <strong>UPI (Google Pay, PhonePe, Paytm, BHIM)</strong>
+                        </div>
+                        <span class="badge-mini bg-emerald-subtle">Instant & Most Popular</span>
+                      </div>
+                    </label>
+
+                    <!-- Card Radio -->
+                    <label class="payment-option-card" data-method="card">
+                      <input type="radio" name="paymentMethodRadio" value="card">
+                      <div class="payment-opt-content">
+                        <div class="payment-opt-title">
+                          <i class="fa-regular fa-credit-card text-accent"></i>
+                          <strong>Credit / Debit Card (Visa, MasterCard, RuPay)</strong>
+                        </div>
+                        <span class="badge-mini">All Banks</span>
+                      </div>
+                    </label>
+
+                    <!-- Net Banking Radio -->
+                    <label class="payment-option-card" data-method="netbanking">
+                      <input type="radio" name="paymentMethodRadio" value="netbanking">
+                      <div class="payment-opt-content">
+                        <div class="payment-opt-title">
+                          <i class="fa-solid fa-building-columns text-accent"></i>
+                          <strong>Net Banking (50+ Banks)</strong>
+                        </div>
+                      </div>
+                    </label>
+
+                    <!-- Cash on Delivery Radio -->
+                    <label class="payment-option-card" data-method="cod">
+                      <input type="radio" name="paymentMethodRadio" value="cod">
+                      <div class="payment-opt-content">
+                        <div class="payment-opt-title">
+                          <i class="fa-solid fa-money-bill-wave text-accent"></i>
+                          <strong>Cash on Delivery (COD)</strong>
+                        </div>
+                        <span class="badge-mini">Pay at doorstep</span>
+                      </div>
+                    </label>
+
+                  </div>
+
+                  <!-- Dynamic Payment Details Box -->
+                  <div class="payment-fields-box" id="paymentFieldsBox">
+                    
+                    <!-- UPI Details -->
+                    <div class="pay-subfield active" id="paySubfieldUpi">
+                      <label for="upiIdInput">Enter Virtual Payment Address (UPI ID)</label>
+                      <div class="upi-input-wrap">
+                        <input type="text" id="upiIdInput" placeholder="username@okhdfcbank or 9876543210@paytm" value="user@okhdfcbank">
+                        <span class="upi-verify-badge"><i class="fa-solid fa-circle-check text-success"></i> Verified</span>
+                      </div>
+                      <small class="text-muted">A simulated payment request will be sent to your UPI app on order submission.</small>
+                    </div>
+
+                    <!-- Card Details -->
+                    <div class="pay-subfield" id="paySubfieldCard" style="display:none;">
+                      <div class="form-group">
+                        <label for="cardNumberInput">Card Number</label>
+                        <input type="text" id="cardNumberInput" placeholder="4532 •••• •••• 8892" maxlength="19" value="4532 8900 1234 5678">
+                      </div>
+                      <div class="form-row-2">
+                        <div class="form-group">
+                          <label for="cardExpiryInput">Expiry Date (MM/YY)</label>
+                          <input type="text" id="cardExpiryInput" placeholder="MM/YY" maxlength="5" value="12/28">
+                        </div>
+                        <div class="form-group">
+                          <label for="cardCvvInput">CVV / CVC</label>
+                          <input type="password" id="cardCvvInput" placeholder="•••" maxlength="4" value="789">
+                        </div>
+                      </div>
+                      <div class="form-group">
+                        <label for="cardNameInput">Name on Card</label>
+                        <input type="text" id="cardNameInput" placeholder="Cardholder name" value="John Doe">
+                      </div>
+                    </div>
+
+                    <!-- Net Banking Details -->
+                    <div class="pay-subfield" id="paySubfieldNetbanking" style="display:none;">
+                      <label for="bankSelect">Select Your Bank</label>
+                      <select id="bankSelect" class="form-select">
+                        <option value="HDFC">HDFC Bank</option>
+                        <option value="SBI">State Bank of India</option>
+                        <option value="ICICI">ICICI Bank</option>
+                        <option value="Axis">Axis Bank</option>
+                        <option value="Kotak">Kotak Mahindra Bank</option>
+                      </select>
+                    </div>
+
+                    <!-- COD Details -->
+                    <div class="pay-subfield" id="paySubfieldCod" style="display:none;">
+                      <div class="cod-notice">
+                        <i class="fa-solid fa-circle-info text-accent"></i>
+                        <p>Keep exact cash of <strong id="codAmountPreview">₹0</strong> ready at the time of delivery. Our courier also accepts QR code payments at your doorstep.</p>
+                      </div>
+                    </div>
+
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Submit Order Button -->
+              <div class="checkout-submit-box">
+                <button type="submit" class="btn btn-primary btn-lg btn-block" id="placeOrderSubmitBtn">
+                  <span id="placeOrderBtnText"><i class="fa-solid fa-lock"></i> Confirm & Place Simulated Order (₹0)</span>
+                  <span id="placeOrderBtnLoader" style="display:none;"><i class="fa-solid fa-circle-notch fa-spin"></i> Processing Secure Order...</span>
+                </button>
+                <p class="terms-disclaimer">By placing your order, you agree to TechWorld's simulated terms of service and express delivery guarantee.</p>
+              </div>
+
+            </form>
+
+          </div>
+
+          <!-- Right Column: Order Summary Sidebar -->
+          <div class="checkout-summary-column">
+            <div class="order-summary-card">
+              <h3>Order Summary (<span id="checkoutItemCount">0</span> items)</h3>
+              
+              <!-- Items Preview List -->
+              <div class="checkout-items-list" id="checkoutItemsList">
+                <!-- Populated via JS -->
+              </div>
+
+              <!-- Price Breakdown -->
+              <div class="summary-breakdown">
+                <div class="summary-row">
+                  <span>Items Subtotal:</span>
+                  <span id="checkoutSubtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                  <span>Shipping Fee:</span>
+                  <span id="checkoutShipping" class="text-success">FREE</span>
+                </div>
+                <div class="summary-row" id="checkoutDiscountRow" style="display:none;">
+                  <span class="text-accent"><i class="fa-solid fa-tag"></i> Promo Discount:</span>
+                  <span id="checkoutDiscountVal" class="text-accent">-₹0</span>
+                </div>
+                <div class="summary-row">
+                  <span>GST / Taxes (Included):</span>
+                  <span id="checkoutTax">₹0</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-total-row">
+                  <span>Final Total:</span>
+                  <span class="total-price" id="checkoutFinalTotal">₹0</span>
+                </div>
+              </div>
+
+              <div class="checkout-perks">
+                <div class="perk-item"><i class="fa-solid fa-truck-fast"></i> Guaranteed Dispatch within 24 Hours</div>
+                <div class="perk-item"><i class="fa-solid fa-shield-halved"></i> 1-Year Comprehensive Brand Warranty</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIEW 7: ORDER CONFIRMATION / SUCCESS VIEW -->
+    <section id="view-order-success" class="app-view">
+      <div class="container success-page-container">
+        
+        <div class="success-card">
+          <div class="success-icon-animation">
+            <div class="success-circle">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+
+          <span class="success-eyebrow">ORDER CONFIRMED & REGISTERED</span>
+          <h1 class="success-title">Thank You for Choosing TechWorld!</h1>
+          <p class="success-desc">Your order has been successfully placed. We have dispatched a simulated order confirmation SMS and email with invoice details.</p>
+
+          <!-- Order Summary Meta Box -->
+          <div class="order-meta-box">
+            <div class="meta-item">
+              <span class="meta-label">ORDER ID</span>
+              <strong class="meta-val text-accent" id="confOrderId">TW-2026-89421</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">ORDER DATE</span>
+              <strong class="meta-val" id="confOrderDate">Aug 17, 2026</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">TOTAL PAID</span>
+              <strong class="meta-val" id="confOrderTotal">₹1,34,900</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">PAYMENT METHOD</span>
+              <strong class="meta-val" id="confOrderMethod">UPI (Verified)</strong>
+            </div>
+          </div>
+
+          <!-- Interactive Order Stages Tracker Preview -->
+          <div class="confirmation-tracker-box">
+            <h4>Live Order Fulfillment Status</h4>
+            <div class="tracking-milestones">
+              <div class="milestone-step step-done">
+                <div class="milestone-icon"><i class="fa-solid fa-check"></i></div>
+                <div class="milestone-text">
+                  <strong>Confirmed</strong>
+                  <span>Just now</span>
+                </div>
+              </div>
+              <div class="milestone-line line-done"></div>
+              <div class="milestone-step step-active">
+                <div class="milestone-icon"><i class="fa-solid fa-box"></i></div>
+                <div class="milestone-text">
+                  <strong>Packing</strong>
+                  <span>In Warehouse</span>
+                </div>
+              </div>
+              <div class="milestone-line"></div>
+              <div class="milestone-step">
+                <div class="milestone-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <div class="milestone-text">
+                  <strong>Shipped</strong>
+                  <span>Expected tomorrow</span>
+                </div>
+              </div>
+              <div class="milestone-line"></div>
+              <div class="milestone-step">
+                <div class="milestone-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                <div class="milestone-text">
+                  <strong>Delivered</strong>
+                  <span>3-5 business days</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Items Ordered Container -->
+          <div class="conf-items-container">
+            <h4>Items in this Order</h4>
+            <div class="conf-items-list" id="confItemsList">
+              <!-- Rendered from JS -->
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="success-actions-row">
+            <button type="button" class="btn btn-primary" id="confTrackOrderBtn">
+              <i class="fa-solid fa-truck-fast"></i> Track Package in Account
+            </button>
+            <button type="button" class="btn btn-secondary" id="confDownloadInvoiceBtn">
+              <i class="fa-solid fa-file-invoice"></i> Download / Print Invoice
+            </button>
+            <button type="button" class="btn btn-outline" id="confContinueShoppingBtn">
+              <i class="fa-solid fa-arrow-left"></i> Continue Shopping
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIEW 8: ABOUT US VIEW -->
+    <section id="view-about" class="app-view">
+      <div class="container about-container">
+        
+        <!-- About Hero -->
+        <div class="about-hero">
+          <span class="section-eyebrow">THE TECHWORLD STORY</span>
+          <h1>Empowering Everyday Lives Through Genuine Technology</h1>
+          <p class="about-hero-text">Founded with a mission to eliminate grey-market confusion, TechWorld is India's dedicated portal for authentic gadgets, zero-delay customer support, and seamless electronic shopping.</p>
+        </div>
+
+        <!-- Mission & Vision Cards -->
+        <div class="about-pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3>Our Mission</h3>
+            <p>To deliver genuine, factory-certified consumer electronics and high-performance hardware with transparent pricing, lightning-fast fulfillment, and uncompromised post-purchase customer satisfaction.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
+            <h3>Our Vision</h3>
+            <p>To become the most trusted digital ecosystem for hardware enthusiasts, creators, pros, and tech-driven households across the subcontinent by 2030.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon"><i class="fa-solid fa-recycle"></i></div>
+            <h3>Eco & E-Waste Responsibility</h3>
+            <p>Committed to responsible electronic disposal, recycling trade-in programs, and plastic-neutral packaging for a greener digital future.</p>
+          </div>
+        </div>
+
+        <!-- Core Values -->
+        <div class="about-values-section">
+          <div class="section-header text-center-header">
+            <span class="section-eyebrow">WHAT DRIVES US</span>
+            <h2 class="section-title">Our Guiding Values</h2>
+          </div>
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-num">01</div>
+              <h4>100% Brand Authenticity</h4>
+              <p>Every product is sourced straight from official distributors with verified serials and Indian warranty registration.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-num">02</div>
+              <h4>Customer First Mentality</h4>
+              <p>No endless robotic IVRs. Real hardware specialists ready to troubleshoot compatibility and setup questions.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-num">03</div>
+              <h4>Fair & Transparent Pricing</h4>
+              <p>Realistic pricing without hidden charges, arbitrary markups, or false countdown timers.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-num">04</div>
+              <h4>Security by Design</h4>
+              <p>State of the art privacy safeguards keeping your sensitive billing and order records strictly safe.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership & Team -->
+        <div class="about-team-section">
+          <div class="section-header text-center-header">
+            <span class="section-eyebrow">THE MINDS BEHIND TECHWORLD</span>
+            <h2 class="section-title">Leadership & Technology Team</h2>
+          </div>
+          <div class="team-grid">
+            
+            <div class="team-card">
+              <div class="team-avatar-box">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=80" alt="Tusha Mehta" loading="lazy">
+              </div>
+              <div class="team-info">
+                <h4>Tusha Mehta</h4>
+                <span class="team-role">Chief Executive Officer</span>
+                <p>Former Hardware Lead at leading tech conglomerates with 14+ years in electronics supply chain.</p>
+              </div>
+            </div>
+
+            <div class="team-card">
+              <div class="team-avatar-box">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=500&auto=format&fit=crop&q=80" alt="Dr. Neha Sen" loading="lazy">
+              </div>
+              <div class="team-info">
+                <h4>Dr. Neha Sen</h4>
+                <span class="team-role">Head of Product & Quality</span>
+                <p>Electronics Engineering specialist passionate about rigorous hardware stress testing and QA.</p>
+              </div>
+            </div>
+
+            <div class="team-card">
+              <div class="team-avatar-box">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&auto=format&fit=crop&q=80" alt="Rohan Deshmukh" loading="lazy">
+              </div>
+              <div class="team-info">
+                <h4>Rohan Deshmukh</h4>
+                <span class="team-role">VP of Logistics & Support</span>
+                <p>Oversees nationwide express warehousing networks ensuring rapid 2-day delivery across 18,000+ PIN codes.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIEW 9: CONTACT US VIEW -->
+    <section id="view-contact" class="app-view">
+      <div class="container contact-container">
+        
+        <div class="contact-header">
+          <span class="section-eyebrow">GET IN TOUCH</span>
+          <h1>We're Here to Help You</h1>
+          <p>Have questions about device specifications, order status, or business bulk inquiries? Contact our friendly support engineers.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Details Cards -->
+          <div class="contact-info-column">
+            
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-details">
+                <h4>Headquarters & Experience Hub</h4>
+                <p>TechWorld Retail Towers, 4th Floor<br>Outer Ring Road, Bellandur<br>Bengaluru, Karnataka 560103, India</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="contact-details">
+                <h4>Phone Support Hotline</h4>
+                <p><strong>+91 98765 43210</strong><br>Mon – Sun: 9:00 AM – 9:00 PM IST</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-details">
+                <h4>Email Inquiries</h4>
+                <p>General: <strong>support@techworld.com</strong><br>Corporate: <strong>enterprise@techworld.com</strong></p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-headset"></i></div>
+              <div class="contact-details">
+                <h4>Live Helpdesk</h4>
+                <p>Average response time: <strong>&lt; 5 minutes</strong> during active business hours.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-column">
+            <div class="contact-form-card">
+              <h3>Send Us a Message</h3>
+              <p>Fill out the form below and our team will get back to you within 2-4 hours.</p>
+              
+              <form id="contactForm" novalidate>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="contactName">Your Name <span class="required">*</span></label>
+                    <input type="text" id="contactName" placeholder="e.g. Vikram Joshi" required>
+                    <span class="field-error" id="errContactName">Please enter your name.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="contactEmail">Email Address <span class="required">*</span></label>
+                    <input type="email" id="contactEmail" placeholder="e.g. vikram@example.com" required>
+                    <span class="field-error" id="errContactEmail">Please enter a valid email.</span>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="contactPhone">Phone Number</label>
+                    <input type="tel" id="contactPhone" placeholder="+91 98765 43210">
+                  </div>
+                  <div class="form-group">
+                    <label for="contactSubject">Inquiry Topic <span class="required">*</span></label>
+                    <select id="contactSubject" required>
+                      <option value="General Support">Product & Technical Query</option>
+                      <option value="Order Tracking">Order & Delivery Inquiries</option>
+                      <option value="Warranty & Return">Warranty, Repair & Returns</option>
+                      <option value="Enterprise / Bulk">Corporate & Bulk Purchasing</option>
+                      <option value="Feedback">Website Feedback</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage">Message / Details <span class="required">*</span></label>
+                  <textarea id="contactMessage" rows="5" placeholder="How can our technical team assist you today?" required></textarea>
+                  <span class="field-error" id="errContactMessage">Please provide details in your message.</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-block" id="contactSubmitBtn">
+                  <i class="fa-solid fa-paper-plane"></i> Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================== -->
+  <!-- MODALS & DRAWERS OVERLAYS                      -->
+  <!-- ============================================== -->
+
+  <!-- 1. SLIDE-OUT SHOPPING CART DRAWER -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <div class="cart-header-title">
+        <i class="fa-solid fa-cart-shopping text-accent"></i>
+        <h3>Your Shopping Cart (<span id="cartDrawerItemCount">0</span>)</h3>
+      </div>
+      <button type="button" class="drawer-close-btn" id="cartDrawerCloseBtn" aria-label="Close cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress Meter -->
+    <div class="free-shipping-meter-wrap" id="shippingMeterWrap">
+      <div class="meter-text" id="shippingMeterText">Add ₹999 for FREE Delivery!</div>
+      <div class="meter-bar-track">
+        <div class="meter-bar-fill" id="shippingMeterFill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items Scrollable List -->
+    <div class="cart-items-body" id="cartItemsBody">
+      <!-- Items dynamically populated via JS -->
+    </div>
+
+    <!-- Empty Cart State in Drawer -->
+    <div class="cart-empty-state" id="cartEmptyState" style="display:none;">
+      <div class="empty-cart-icon"><i class="fa-solid fa-cart-arrow-down"></i></div>
+      <h4>Your Cart is Empty</h4>
+      <p>Looks like you haven't added any cutting-edge electronics to your bag yet.</p>
+      <button type="button" class="btn btn-primary" id="cartEmptyShopBtn">
+        <i class="fa-solid fa-arrow-left"></i> Start Shopping
+      </button>
+    </div>
+
+    <!-- Cart Footer with Totals and Checkout -->
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      
+      <!-- Promo Code Input Group -->
+      <div class="promo-coupon-box">
+        <div class="coupon-input-group">
+          <input type="text" id="cartCouponInput" placeholder="Enter Promo Code (e.g. TECH10)" uppercase>
+          <button type="button" id="cartApplyCouponBtn" class="btn btn-sm btn-secondary">Apply</button>
+        </div>
+        <div class="applied-coupon-pill" id="appliedCouponPill" style="display:none;">
+          <span id="appliedCouponLabel"><i class="fa-solid fa-tag"></i> TECH10 applied (-10%)</span>
+          <button type="button" id="removeCouponBtn" title="Remove coupon"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+
+      <!-- Price Breakdown in Drawer -->
+      <div class="cart-totals-breakdown">
+        <div class="cart-total-row">
+          <span>Subtotal:</span>
+          <span id="cartDrawerSubtotal">₹0</span>
+        </div>
+        <div class="cart-total-row" id="cartDrawerDiscountRow" style="display:none;">
+          <span class="text-accent">Discount:</span>
+          <span id="cartDrawerDiscountVal" class="text-accent">-₹0</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Delivery:</span>
+          <span id="cartDrawerShipping" class="text-success">FREE</span>
+        </div>
+        <div class="cart-total-row final-total-row">
+          <span>Estimated Total:</span>
+          <span class="final-total-val" id="cartDrawerFinalTotal">₹0</span>
+        </div>
+      </div>
+
+      <div class="cart-footer-actions">
+        <button type="button" class="btn btn-primary btn-lg btn-block" id="cartProceedCheckoutBtn">
+          <i class="fa-solid fa-lock"></i> Proceed to Checkout
+        </button>
+        <button type="button" class="btn btn-link btn-block btn-clear-cart" id="clearCartBtn">
+          <i class="fa-regular fa-trash-can"></i> Clear Entire Cart
+        </button>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- 2. PRODUCT DETAILS QUICK-VIEW MODAL -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="modal-card product-detail-modal" id="productDetailModal">
+      
+      <button type="button" class="modal-close-btn" id="productModalCloseBtn" aria-label="Close product details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-product-layout">
+        
+        <!-- Left: Product Image & Gallery -->
+        <div class="modal-image-column">
+          <div class="modal-main-img-box">
+            <span class="modal-stock-badge" id="modalStockBadge">In Stock</span>
+            <img src="" alt="" id="modalProductImg" class="modal-main-img">
+          </div>
+          <!-- Gallery Thumbnails -->
+          <div class="modal-thumbnails" id="modalThumbnails">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- Right: Details, Specs, Pricing & Actions -->
+        <div class="modal-info-column">
+          
+          <div class="modal-brand-row">
+            <span class="modal-brand-tag" id="modalProductBrand">Apple</span>
+            <span class="modal-sku-tag" id="modalProductCategory">Smartphones</span>
+          </div>
+
+          <h2 class="modal-product-title" id="modalProductTitle">Apple iPhone 15 Pro Max</h2>
+
+          <!-- Rating & Reviews -->
+          <div class="modal-rating-row">
+            <div class="rating-stars" id="modalRatingStars"></div>
+            <span class="rating-score" id="modalRatingScore">4.9</span>
+            <span class="reviews-count" id="modalReviewsCount">(142 Customer Reviews)</span>
+          </div>
+
+          <!-- Price & Savings -->
+          <div class="modal-price-box">
+            <div class="modal-price-current" id="modalPriceCurrent">₹1,34,900</div>
+            <div class="modal-price-mrp" id="modalPriceMrp">₹1,59,900</div>
+            <span class="modal-discount-pill" id="modalDiscountPill">Save ₹25,000 (16% OFF)</span>
+          </div>
+
+          <!-- Description -->
+          <p class="modal-description" id="modalProductDesc">
+            Precision aerospace-grade titanium design with A17 Pro Bionic chipset, customizable Action Button, and next-generation 48MP camera system.
+          </p>
+
+          <!-- Specifications Matrix -->
+          <div class="modal-specs-section">
+            <span class="specs-title"><i class="fa-solid fa-microchip"></i> Key Technical Specifications</span>
+            <div class="specs-table" id="modalSpecsTable">
+              <!-- Dynamically populated from JS -->
+            </div>
+          </div>
+
+          <!-- Color / Variant Selector -->
+          <div class="modal-variant-section" id="modalVariantSection">
+            <span class="variant-label">Color Finish: <strong id="modalSelectedColor">Titanium Black</strong></span>
+            <div class="color-options-row" id="modalColorOptions">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Quantity & Purchase Controls -->
+          <div class="modal-purchase-controls">
+            
+            <div class="qty-selector-wrap">
+              <span class="qty-label">Quantity:</span>
+              <div class="qty-counter">
+                <button type="button" class="qty-btn" id="modalQtyMinus" aria-label="Decrease quantity"><i class="fa-solid fa-minus"></i></button>
+                <input type="number" id="modalQtyInput" value="1" min="1" max="10" readonly aria-label="Selected quantity">
+                <button type="button" class="qty-btn" id="modalQtyPlus" aria-label="Increase quantity"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+
+            <div class="modal-action-buttons">
+              <button type="button" class="btn btn-primary btn-lg" id="modalAddToCartBtn">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+              <button type="button" class="btn btn-accent btn-lg" id="modalBuyNowBtn">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button type="button" class="btn-wishlist-toggle" id="modalWishlistToggleBtn" title="Add to Wishlist">
+                <i class="fa-regular fa-heart" id="modalWishlistIcon"></i>
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Pincode Delivery Check Simulation -->
+          <div class="pincode-check-card">
+            <div class="pincode-label"><i class="fa-solid fa-truck-fast"></i> Check Delivery to Your Location:</div>
+            <div class="pincode-input-wrap">
+              <input type="text" id="pincodeCheckInput" placeholder="Enter 6-digit PIN code (e.g. 560001)" maxlength="6">
+              <button type="button" id="pincodeCheckBtn" class="btn btn-sm btn-secondary">Check</button>
+            </div>
+            <div class="pincode-feedback" id="pincodeFeedback" style="display:none;"></div>
+          </div>
+
+          <!-- Customer Reviews Tab in Modal -->
+          <div class="modal-reviews-section">
+            <div class="reviews-header-row">
+              <h4>Customer Ratings & Reviews</h4>
+              <button type="button" class="btn btn-outline btn-xs" id="openReviewFormBtn">
+                <i class="fa-solid fa-pen-to-square"></i> Write a Review
+              </button>
+            </div>
+
+            <!-- Simulated Review Form -->
+            <form class="add-review-form" id="addReviewForm" style="display:none;">
+              <div class="form-group">
+                <label>Your Rating:</label>
+                <div class="star-rating-input" id="starRatingInput">
+                  <i class="fa-regular fa-star" data-rating="1"></i>
+                  <i class="fa-regular fa-star" data-rating="2"></i>
+                  <i class="fa-regular fa-star" data-rating="3"></i>
+                  <i class="fa-regular fa-star" data-rating="4"></i>
+                  <i class="fa-regular fa-star" data-rating="5"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="text" id="reviewAuthorInput" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <textarea id="reviewTextInput" rows="3" placeholder="Share your hands-on experience with this product..." required></textarea>
+              </div>
+              <div class="review-form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">Submit Review</button>
+                <button type="button" class="btn btn-outline btn-sm" id="cancelReviewBtn">Cancel</button>
+              </div>
+            </form>
+
+            <div class="product-reviews-list" id="modalProductReviewsList">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Related Products in Category (Bottom of modal) -->
+      <div class="modal-related-section">
+        <h3 class="related-section-title">Related Products You May Like</h3>
+        <div class="related-products-row" id="modalRelatedProductsRow">
+          <!-- Populated from JS -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 3. USER AUTHENTICATION / LOGIN & REGISTER MODAL -->
+  <div class="modal-backdrop" id="authModalBackdrop">
+    <div class="modal-card auth-modal" id="authModal">
+      
+      <button type="button" class="modal-close-btn" id="authModalCloseBtn" aria-label="Close Authentication Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="auth-modal-header">
+        <div class="logo-icon-box small">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+        <h2 id="authModalTitle">Welcome to TechWorld</h2>
+        <p id="authModalSubtitle">Sign in to manage orders, wishlist and saved addresses</p>
+      </div>
+
+      <!-- Auth Tabs Switcher -->
+      <div class="auth-tab-switch">
+        <button type="button" class="auth-tab-btn active" id="authTabLogin">Sign In</button>
+        <button type="button" class="auth-tab-btn" id="authTabRegister">Create Account</button>
+      </div>
+
+      <!-- Login Form -->
+      <form class="auth-form" id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <div class="input-with-icon">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" id="loginEmail" placeholder="e.g. rahul@example.com" value="john.doe@techworld.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="loginPassword" placeholder="••••••••" value="demo1234" required>
+          </div>
+        </div>
+        <div class="form-extras-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="loginRememberMe" checked>
+            <span class="custom-checkbox"></span>
+            <span class="label-text">Remember me</span>
+          </label>
+          <button type="button" class="btn-text-sm" id="forgotPassBtn">Forgot password?</button>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="loginSubmitBtn">
+          Sign In to Account
+        </button>
+        
+        <!-- Demo Instant Fill -->
+        <div class="demo-login-box">
+          <span>Demo Account Loaded: <strong>john.doe@techworld.com</strong></span>
+          <button type="button" class="btn btn-outline btn-xs" id="quickDemoLoginBtn">Instant One-Click Login</button>
+        </div>
+      </form>
+
+      <!-- Register Form -->
+      <form class="auth-form" id="registerForm" style="display:none;">
+        <div class="form-group">
+          <label for="regFullName">Full Name</label>
+          <div class="input-with-icon">
+            <i class="fa-regular fa-user"></i>
+            <input type="text" id="regFullName" placeholder="e.g. Ananya Sen" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email Address</label>
+          <div class="input-with-icon">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" id="regEmail" placeholder="e.g. ananya@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="regPhone">Mobile Phone</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" id="regPhone" placeholder="10-digit mobile number" maxlength="10" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="regPassword">Create Password</label>
+          <div class="input-with-icon">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="regPassword" placeholder="Minimum 6 characters" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="regSubmitBtn">
+          Create TechWorld Account
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- 4. ADD NEW ADDRESS MODAL -->
+  <div class="modal-backdrop" id="addressModalBackdrop">
+    <div class="modal-card address-modal" id="addressModal">
+      <button type="button" class="modal-close-btn" id="addressModalCloseBtn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h3>Add New Delivery Address</h3>
+      <form id="newAddressForm" class="new-address-form">
+        <div class="form-group">
+          <label for="addrLabelInput">Address Nickname (e.g. Home, Office, Studio)</label>
+          <input type="text" id="addrLabelInput" placeholder="e.g. Home" required>
+        </div>
+        <div class="form-group">
+          <label for="addrStreetInput">Street Address / Flat No.</label>
+          <input type="text" id="addrStreetInput" placeholder="Flat 304, Green Palms Apt" required>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="addrCityInput">City</label>
+            <input type="text" id="addrCityInput" placeholder="Bengaluru" required>
+          </div>
+          <div class="form-group">
+            <label for="addrStateInput">State</label>
+            <input type="text" id="addrStateInput" placeholder="Karnataka" required>
+          </div>
+          <div class="form-group">
+            <label for="addrPincodeInput">PIN Code</label>
+            <input type="text" id="addrPincodeInput" placeholder="560001" maxlength="6" required>
+          </div>
+        </div>
+        <div class="modal-footer-btns">
+          <button type="submit" class="btn btn-primary">Save Address</button>
+          <button type="button" class="btn btn-outline" id="cancelAddressModalBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 5. PRINT / INVOICE MODAL -->
+  <div class="modal-backdrop" id="invoiceModalBackdrop">
+    <div class="modal-card invoice-modal" id="invoiceModal">
+      <div class="invoice-modal-header no-print">
+        <h3><i class="fa-solid fa-file-invoice"></i> Tax Invoice & Order Receipt</h3>
+        <div>
+          <button type="button" class="btn btn-primary btn-sm" id="printInvoiceActionBtn">
+            <i class="fa-solid fa-print"></i> Print Invoice
+          </button>
+          <button type="button" class="modal-close-btn inline-close" id="invoiceModalCloseBtn" aria-label="Close invoice">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+      <div class="invoice-printable-area" id="invoicePrintableArea">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================== -->
+  <!-- SITE FOOTER                                    -->
+  <!-- ============================================== -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container footer-main-content">
+      <div class="footer-grid">
+        
+        <!-- Brand Info Column -->
+        <div class="footer-col brand-col">
+          <div class="brand-logo footer-logo">
+            <div class="logo-icon-box">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="logo-text">
+              <span class="logo-title">TECH<span class="text-accent">WORLD</span></span>
+              <span class="logo-tagline">Electronics & Gadgets</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Your premier destination for 100% authentic smartphones, flagship laptops, audiophile sound systems, smart wearables, and power accessories.
+          </p>
+          <div class="footer-socials">
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Categories -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Top Categories</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog" class="footer-link" data-view="catalog" data-category="smartphones">5G Flagship Smartphones</a></li>
+            <li><a href="#catalog" class="footer-link" data-view="catalog" data-category="laptops">Pro Laptops & Tablets</a></li>
+            <li><a href="#catalog" class="footer-link" data-view="catalog" data-category="audio">ANC Headphones & Audio</a></li>
+            <li><a href="#catalog" class="footer-link" data-view="catalog" data-category="wearables">Smartwatches & Trackers</a></li>
+            <li><a href="#catalog" class="footer-link" data-view="catalog" data-category="accessories">Fast Charging & Power</a></li>
+            <li><a href="#deals" class="footer-link" data-view="deals">Flash Tech Deals</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="#track-order" class="footer-link" data-view="track-order">Track Your Package</a></li>
+            <li><a href="#account" class="footer-link" data-view="account">My Account & Orders</a></li>
+            <li><a href="#contact" class="footer-link" data-view="contact">Warranty Registration</a></li>
+            <li><a href="#contact" class="footer-link" data-view="contact">7-Day Easy Returns</a></li>
+            <li><a href="#contact" class="footer-link" data-view="contact">Corporate Bulk Purchasing</a></li>
+            <li><a href="#about" class="footer-link" data-view="about">About TechWorld</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Operating Hours -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Experience Hub</h4>
+          <div class="footer-contact-info">
+            <p><i class="fa-solid fa-location-dot"></i> TechWorld Towers, Bellandur, Bengaluru 560103</p>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210 (Toll Free)</p>
+            <p><i class="fa-solid fa-envelope"></i> support@techworld.com</p>
+            <p><i class="fa-solid fa-clock"></i> Mon–Sun: 9:00 AM – 9:00 PM IST</p>
+          </div>
+          <div class="payment-badges-row">
+            <span class="pay-badge"><i class="fa-brands fa-google-pay"></i> GPay</span>
+            <span class="pay-badge"><i class="fa-solid fa-credit-card"></i> Cards</span>
+            <span class="pay-badge"><i class="fa-solid fa-mobile-screen"></i> UPI</span>
+            <span class="pay-badge"><i class="fa-solid fa-money-bill"></i> COD</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-flex">
+          <p>© 2026 TechWorld Electronics & Gadgets. Task ID: WD-EC-003 • Data Alcott Systems Web Development Internship.</p>
+          <div class="footer-bottom-links">
+            <a href="#about">Privacy Policy</a>
+            <span>•</span>
+            <a href="#about">Terms of Sale</a>
+            <span>•</span>
+            <a href="#about">E-Waste Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Vanilla JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
