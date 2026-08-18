@@ -2615,3 +2615,92 @@ html { overflow-x: hidden; }
   .cart-drawer { width: 85vw; right: -85vw; }
   .cart-drawer.open { transform: translateX(-85vw); }
 }
+/* ==========================================================================
+   MOBILE RESPONSIVE FIX — 320px–414px
+   Targeted fixes for category overflow + hero overflow
+   ========================================================================== */
+
+/* ---- Categories: single column on phones ---- */
+@media (max-width: 600px) {
+  .categories-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.85rem;
+  }
+  .category-card {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* ---- Hero: prevent text/button overflow ---- */
+@media (max-width: 600px) {
+  .hero-section {
+    padding: 2.5rem 0 3rem;
+    overflow: hidden;
+  }
+  .hero-container {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+    gap: 1.75rem;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .hero-subtext {
+    font-size: 0.95rem;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    word-break: break-word;
+  }
+  .hero-heading {
+    font-size: 1.85rem;
+    word-break: break-word;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+    align-items: stretch;
+  }
+  .hero-cta-group .btn {
+    width: 100%;
+    justify-content: center;
+    white-space: normal;
+  }
+  .hero-features-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+  .hero-card-featured {
+    max-width: 100%;
+    overflow: hidden;
+  }
+}
+
+/* ---- Promo dual grid: single column on phones ---- */
+@media (max-width: 600px) {
+  .promo-dual-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ---- Announcement bar: truncate on small screens ---- */
+@media (max-width: 480px) {
+  .announcement-text {
+    font-size: 0.78rem;
+  }
+  .bar-content {
+    overflow: hidden;
+  }
+}
+
+/* ---- General overflow guard for all sections ---- */
+@media (max-width: 600px) {
+  .section-page,
+  .page-section,
+  [class*="-section"],
+  [class*="-container"] {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+}
